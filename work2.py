@@ -1,5 +1,4 @@
 mnozh = 1
-
 for i in range(9):
     mn = 1
     for j in range(9):
